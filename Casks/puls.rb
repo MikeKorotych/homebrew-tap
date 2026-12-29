@@ -1,6 +1,6 @@
 cask "puls" do
-  version "1.3"
-  sha256 "1c1bcf6901fd6eca49aa4093806318cb22496d5c69671750026165eb2415ea31"
+  version "1.3.1"
+  sha256 "5d0e5d9bf72239e875a8fbc3580ea4a484ea15fe12c1087eb4764131dcd65003"
 
   url "https://github.com/MikeKorotych/puls/releases/download/v#{version}/Puls-#{version}.dmg"
   name "Puls"
