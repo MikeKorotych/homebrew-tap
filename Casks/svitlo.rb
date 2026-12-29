@@ -1,6 +1,6 @@
 cask "svitlo" do
-  version "1.2"
-  sha256 "fcab4db9cdae59e0cc4e3dc30df93b3d6ce88b2675f01a06a427d8b905ccd2e8"
+  version "1.2.1"
+  sha256 "f3eb94a4e3ae01c294474fb3ca51e0afd8bcb3d179f523bcf200a41208351ffc"
 
   url "https://github.com/MikeKorotych/svitlo/releases/download/v#{version}/Svitlo-#{version}.dmg"
   name "Svitlo"
