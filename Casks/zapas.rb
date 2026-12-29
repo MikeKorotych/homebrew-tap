@@ -1,6 +1,6 @@
 cask "zapas" do
-  version "1.6.2"
-  sha256 "d1432e711f05b1e9a4c84c35902105c6c542545d8ea67a3a85bd2cd1af29a2df"
+  version "1.7"
+  sha256 "ceb108a91edbf212ea2887bd5f155071d05ee93093db2fe206ab365df96eb1b2"
 
   url "https://github.com/MikeKorotych/zapas/releases/download/v#{version}/Zapas-#{version}.dmg"
   name "Zapas"
