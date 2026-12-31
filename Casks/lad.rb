@@ -1,6 +1,6 @@
 cask "lad" do
-  version "0.1"
-  sha256 "0a0508cef6ab5c20161b388488d69c0b464e2550a5e53479f8a9cee165096297"
+  version "0.1.1"
+  sha256 "88964169e33bedef92db0a8022042df598fbd5256836699b838fe13adc88be57"
 
   url "https://github.com/MikeKorotych/lad/releases/download/v#{version}/Lad-#{version}.dmg"
   name "Lad"
